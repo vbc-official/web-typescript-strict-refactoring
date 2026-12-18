@@ -1,0 +1,17 @@
+{
+  "name": "web-typescript-strict-refactoring",
+  "displayName": "TypeScript Strict Mode Migration and Type-Safe Generics (Chuyển đổi TypeScript Strict Mode và Generics An toàn Kiểu)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-typescript-strict-refactoring",
+  "homepage": "https://github.com/vbc-official",
+  "description": "TypeScript Strict Mode Migration and Type-Safe Generics | Chuyển đổi TypeScript Strict Mode và Generics An toàn Kiểu - Nâng cấp codebase JavaScript hoặc TypeScript lỏng lẻo lên strict",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-typescript-strict-refactoring (Chuyển đổi TypeScript Strict Mode và Generics An toàn Kiểu) to my current task",
+    "Validate inputs and checklist for web-typescript-strict-refactoring"
+  ]
+}
